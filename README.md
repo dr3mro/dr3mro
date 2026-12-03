@@ -61,6 +61,7 @@ are designed in from the start, not bolted on.
 
 | Project | Stack | What it does |
 |---|---|---|
+| [Aurevia Care](https://github.com/dr3mro/Aurevia-Care) | Java · Spring Boot · React · React Native · PostgreSQL · Docker | Multi-tenant healthcare platform with a staff web app, patient mobile app, and API |
 | [Valhalla-server](https://github.com/dr3mro/Valhalla-server) | C++20 · Drogon · PostgreSQL · Docker | Multi-tenant healthcare REST backend — 89 endpoints, JWT, bitmask RBAC, CI |
 | [Grocery_Frequency_Report](https://github.com/dr3mro/CS-210-12997-Project_Three_Grocery_Frequency_Report_App) | C++ | Reads grocery item names from an input file, counts each item's frequency, writes the results to a report file, and provides an interactive menu for searching and displaying the collected data. |
 | [SmartClinic](https://github.com/dr3mro/SmartClinic) | C++ · Qt · SQLite | Cross-platform EMR desktop app with multi-specialty record workflows |
